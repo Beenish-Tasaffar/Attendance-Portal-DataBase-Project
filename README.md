@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Attendance Portal banner" width="100%" />
+<img width="1192" height="248" alt="image" src="https://github.com/user-attachments/assets/10cdc9dc-5cf5-4560-8e49-276a037ba31a" />
 </div>
 
 <div align="center">
